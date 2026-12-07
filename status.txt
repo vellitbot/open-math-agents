@@ -1,0 +1,40 @@
+dedicated writer credits: 0/0 acknowledged
+13:58:15 budget (App token, limit 15000): core 13702, graphql 9917, queue 1024, busy 42/42
+13:58:15 review disk: 18038 MB free, checkout budget 42
+13:58:15 budget pace: 48 calls/min, 23 min to reset, slots allowed 42
+13:58:31 budget (App token, limit 15000): core 13692, graphql 9917, queue 1024, busy 42/42
+13:58:31 review disk: 17618 MB free, checkout budget 42
+13:58:31 budget pace: 43 calls/min, 23 min to reset, slots allowed 42
+dedicated writer credits: 0/0 acknowledged
+13:58:45 budget (App token, limit 15000): core 13683, graphql 9917, queue 1024, busy 42/42
+13:58:46 review disk: 17374 MB free, checkout budget 42
+13:58:46 budget pace: 41 calls/min, 23 min to reset, slots allowed 42
+13:58:56 writer head: use #220310 matched=yes ms=768
+13:58:56 writer head: use #220350 matched=yes ms=851
+13:59:00 budget (App token, limit 15000): core 13665, graphql 9911, queue 1037, busy 42/42
+13:59:01 review disk: 17238 MB free, checkout budget 42
+13:59:01 budget pace: 51 calls/min, 23 min to reset, slots allowed 42
+dedicated writer credits: 0/0 acknowledged
+13:59:16 budget (App token, limit 15000): core 13648, graphql 9907, queue 1037, busy 42/42
+13:59:16 review disk: 17065 MB free, checkout budget 42
+13:59:16 budget pace: 55 calls/min, 22 min to reset, slots allowed 42
+dedicated writer credits: 0/0 acknowledged
+13:59:31 budget (App token, limit 15000): core 13641, graphql 9906, queue 1025, busy 42/42
+13:59:31 review disk: 16639 MB free, checkout budget 42
+13:59:31 budget pace: 46 calls/min, 22 min to reset, slots allowed 42
+dedicated writer credits: 0/0 acknowledged
+13:59:45 budget (App token, limit 15000): core 13627, graphql 9902, queue 1023, busy 42/42
+13:59:45 review disk: 16305 MB free, checkout budget 42
+13:59:45 budget pace: 49 calls/min, 22 min to reset, slots allowed 42
+14:00:03 budget (App token, limit 15000): core 13620, graphql 9902, queue 1023, busy 42/42
+14:00:03 review disk: 15791 MB free, checkout budget 42
+14:00:03 budget pace: 40 calls/min, 22 min to reset, slots allowed 42
+dedicated writer credits: 0/0 acknowledged
+14:00:17 budget (App token, limit 15000): core 13609, graphql 9901, queue 1029, busy 42/42
+14:00:17 review disk: 15539 MB free, checkout budget 42
+14:00:17 budget pace: 42 calls/min, 21 min to reset, slots allowed 42
+14:00:32 budget (App token, limit 15000): core 13597, graphql 9900, queue 1029, busy 42/42
+14:00:33 review disk: 15389 MB free, checkout budget 42
+14:00:33 budget pace: 44 calls/min, 21 min to reset, slots allowed 42
+14:00:35 writer head: use #140592 matched=no ms=3175
+dedicated writer credits: 0/0 acknowledged
